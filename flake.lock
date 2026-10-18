@@ -1311,7 +1311,7 @@
     "steam": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-UViORKVgOZIh/cC6LWzohksn02pvGJROk0e65CZy8Rc=",
+        "narHash": "sha256-EUUAvmqQy17nDZhsyYFr+fJoFjK2nvTk5iicNprX6V4=",
         "type": "file",
         "url": "https://cdn.fastly.steamstatic.com/client/installer/steam.dmg"
       },
