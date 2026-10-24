@@ -1,3 +1,3 @@
 [submodule "configs"]
 	path = configs
-	url = git@gitlab.com:repolish/hosts.git
+	url = ssh://git@gitlab.com/repolish/hosts.git
