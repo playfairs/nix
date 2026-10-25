@@ -44,6 +44,7 @@ in
       onefetch
       tailscale
       mednafen
+      prettier
       gnupg
       yazi
       rar

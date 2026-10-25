@@ -2,7 +2,7 @@
 set -euo pipefail
 
 ## Defaults
-keepGensDef=30; keepDaysDef=30
+keepGensDef=2; keepDaysDef=1
 keepGens=$keepGensDef; keepDays=$keepDaysDef
 
 ## Usage
