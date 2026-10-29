@@ -42,7 +42,8 @@
         };
         betterAudioPlayer.enable = true;
         betterBlockedUsers.enable = true;
-        betterFolders.enable = false; # Probably don't need this for a while since Discord is updating folders
+        # betterFolders.enable = true;
+        # false doesn't seem to do shit so I'm just commenting it out
         betterGifPicker.enable = true;
         callTimer = {
           enable = true;
