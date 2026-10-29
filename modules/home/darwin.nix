@@ -99,8 +99,8 @@ lib.optionalAttrs (!linux) {
     };
   };
 
-  programs.setWallpaper = {
-    enable = true;
-    wallpaperPath = flakeConfig.user.wallpaper or ../../wallpapers/misc/saturn2.png;
-  };
+  # programs.setWallpaper = {
+  #   enable = true;
+  #   wallpaperPath = flakeConfig.user.wallpaper or ../../wallpapers/misc/saturn2.png;
+  # };
 }
