@@ -11,15 +11,9 @@
     discord-rpc-lsp.url = "gitlab:invra/discord-rpc-lsp";
     treefmt-nix.url = "github:numtide/treefmt-nix";
     nix-dev.url = "gitlab:invra/inc";
-    asteride.url = "github:Aster-IDE/AsterIDE/v2";
     lish.url = "github:repolish/lish";
     nix-sweep.url = "github:jzbor/nix-sweep";
-    nox.url = "github:playfairs/nox";
-
-    shitty = {
-      url = "github:playfairs/shitty";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    nox.url = "gitlab:repolish/nox";
 
     nushell = {
       url = "github:nushell/nushell?dir=scripts/nix";

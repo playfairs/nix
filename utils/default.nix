@@ -18,12 +18,10 @@ let
       stylix
       nushell
       nix-dev
-      asteride
       sysfetch
       lish
       nix-sweep
       nox
-      shitty
       ;
     inherit flakeConfig;
     extraOverlays = with flakeInputs; [

@@ -2,11 +2,9 @@
   pkgs,
   lib,
   nix-dev,
-  asteride,
   nix-sweep,
   lish,
   nox,
-  shitty,
   ...
 }:
 
@@ -67,7 +65,6 @@ in
       unzip
       nil
       nixd
-      (shitty.packages.${pkgs.stdenv.hostPlatform.system}.default)
       # yt-dlp
       # ani-cli
       yazi
@@ -86,7 +83,6 @@ in
       with pkgs;
       [
         utm
-        (asteride.packages.${pkgs.stdenv.hostPlatform.system}.asteride)
         (lish.packages.${pkgs.stdenv.hostPlatform.system}.lish)
         (nox.packages.${pkgs.stdenv.hostPlatform.system}.nox)
         pika

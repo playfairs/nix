@@ -3,7 +3,6 @@
   darwin,
   lib,
   flakeConfig,
-  shitty,
   ...
 }:
 let
@@ -62,7 +61,6 @@ let
 in
 {
   imports = [
-    shitty.homeModules.default
     ./elvish.nix
     ./starship.nix
   ];
@@ -102,15 +100,6 @@ in
     autosuggestion.enable = true;
     syntaxHighlighting.enable = true;
     historySubstringSearch.enable = true;
-
-    shellAliases = commonAliases // posixAliases // darwinAliases;
-  };
-
-  programs.shit = {
-    enable = true;
-    initContent = ''
-      fastfetch
-    '';
 
     shellAliases = commonAliases // posixAliases // darwinAliases;
   };
