@@ -30,16 +30,6 @@
           pitch = 1.25;
           messageLengthLimit = 1000000;
         };
-        appleMusicRichPresence = {
-          enable = true;
-          refreshInterval = 1.0;
-          activityType = 2;
-          enableButtons = false;
-          stateString = "{artist}";
-          largeImageType = "Artist";
-          smallImageType = "Disabled";
-          largeImageLink = "Artist";
-        };
         betterAudioPlayer.enable = true;
         betterBlockedUsers.enable = true;
         # betterFolders.enable = true;
