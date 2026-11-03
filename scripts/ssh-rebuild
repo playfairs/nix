@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+
+sudo GIT_SSH_COMMAND="ssh -i /Users/playfairs/.ssh/id_ed25519_gitlab -o IdentitiesOnly=yes" \
+  darwin-rebuild switch --flake ~/.nix#macbook
