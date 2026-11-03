@@ -40,7 +40,7 @@
       color14 = "#ebbcba";
       color15 = "#e0def4";
 
-      background_opacity = "0.60";
+      background_opacity = "0.80";
       macos_titlebar_color = "background";
       hide_window_decorations = "titlebar-only";
       remember_window_size = false;
