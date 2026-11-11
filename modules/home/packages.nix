@@ -36,6 +36,7 @@ in
       emacs
       vim-full
       cloudflared
+      sl
       # cargo
       listadmin
       pnpm
