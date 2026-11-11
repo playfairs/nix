@@ -89,19 +89,13 @@
         };
         equicordHelper = {
           enable = true;
-          showYourOwnActivityButtons = true;
-          refreshSlashCommands = true;
-          accountStandingButton = true;
-          restoreFileDownloadButton = true;
-          noModalAnimation = true;
-          disableAdoptTagPrompt = true;
         };
         equicordToolbox.enable = true;
         experiments = {
           enable = true;
           toolbarDevMenu = true;
         };
-        expressionCloner.enable = true;
+        expressionManager.enable = true;
         fixCodeblockGap.enable = true;
         followVoiceUser = {
           enable = true;
@@ -320,7 +314,6 @@
         serverListIndicators = {
           enable = true;
           mode = 1;
-          useCompact = true;
         };
         shikiCodeblocks = {
           enable = true;
