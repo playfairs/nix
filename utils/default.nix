@@ -38,6 +38,7 @@ let
         "nvidia-settings"
         "davinci-resolve"
         "vscode"
+        "discord-development"
         "steam-unwrapped"
         "steam_osx"
         "steam"

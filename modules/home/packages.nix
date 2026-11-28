@@ -36,6 +36,7 @@ in
       emacs
       vim-full
       cloudflared
+      yt-dlp
       sl
       # cargo
       listadmin
@@ -95,9 +96,13 @@ in
         # }))
 
         rustup
+        mumble
         discord-rpc
         lolcat
+        vis
+        ani-cli
         discord-canary
+        discord-development
         bindfs
         tokei
         locker

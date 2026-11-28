@@ -35,6 +35,7 @@ let
     "asteride-dev" = "nix run github:Aster-IDE/AsterIDE/dev";
     "gut" = "git";
     "hls" = "haskell-language-server-9.10.3";
+    "vis" = "~/.nix-profile/bin/vis";
   };
 
   darwinAliases = lib.optionalAttrs darwin {
@@ -154,6 +155,6 @@ in
   };
 
   home.file.".hushlogin".text = "";
-  my.starship.format = "format2"; # "default" | "minimal" | "barebones" | "format1" | "format2" | "filled"
+  my.starship.format = "barebones"; # "default" | "minimal" | "barebones" | "format1" | "format2" | "filled"
   my.starship.theme = "catppuccin"; # "tokyo_night" | "catppuccin" | "gruvbox" — ignored when format = "filled"
 }

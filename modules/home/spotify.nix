@@ -14,12 +14,15 @@ in
   programs = {
 
     spicetify = {
-      # enable = true;
+      enable = true;
 
-      # theme = spice-pkgs.themes.sleek;
-      # colorScheme = "RosePine";
+      theme = spice-pkgs.themes.sleek;
+      colorScheme = "RosePine";
       enabledExtensions = with spice-pkgs.extensions; [
         beautifulLyrics
+      ];
+      enabledCustomApps = with spice-pkgs.apps; [
+        marketplace
       ];
     };
     spotify-player = {

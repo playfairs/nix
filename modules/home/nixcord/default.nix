@@ -219,7 +219,7 @@
                 name = "1";
                 color = 6323595;
                 collapsed = true;
-                channels = [ "1509429165286494323" ];
+                channels = [ "1569727411917164594" ];
               }
               {
                 id = "z8962eq42km";

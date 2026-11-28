@@ -172,10 +172,10 @@ let
     themeName:
     mkPaletteBase themeName
     // {
-      format = "$directory$character";
+      format = "$character";
       character = {
-        error_symbol = "[λ](bold danger) :";
-        success_symbol = "[λ](bold ok) :";
+        error_symbol = "[❯](bold danger)";
+        success_symbol = "[❯](bold ok)";
       };
     };
 
