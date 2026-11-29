@@ -1,0 +1,2 @@
+#!/bin/bash
+open "https://www.tiktok.com/search?q=$(jq -nr --arg q "$*" '$q|@uri')"
