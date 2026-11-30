@@ -25,23 +25,26 @@ lib.optionalAttrs (!linux) {
 
     defaults = {
       NSGlobalDomain = {
-        AppleShowAllExtensions = false;
+        AppleShowAllExtensions = true;
         NSWindowShouldDragOnGesture = true; # Cmd + Ctrl to drag from window anywhere not needing it's chrome
         NSAutomaticSpellingCorrectionEnabled = false;
         NSDocumentSaveNewDocumentsToCloud = false; # Default save files to disk not iCloud
-        NSTableViewDefaultSizeMode = 2; # Force set icon size to default value
+        NSTableViewDefaultSizeMode = 1; # Force set icon size to default value
         NSAutomaticQuoteSubstitutionEnabled = false;
         NSAutomaticPeriodSubstitutionEnabled = false;
         NSAutomaticDashSubstitutionEnabled = false;
         NSAutomaticInlinePredictionEnabled = false;
         NSAutomaticCapitalizationEnabled = false;
         AppleICUForce24HourTime = true;
-        "com.apple.keyboard.fnState" = true;
+        "com.apple.keyboard.fnState" = false;
         AppleTemperatureUnit = "Celsius";
         AppleMeasurementUnits = "Centimeters";
         AppleMetricUnits = true;
-        AppleHighlightColor = "0.968627 0.831373 1.000000 Purple";
-        AppleAccentColor = 5;
+        AppleHighlightColor = "0.847059 0.847059 0.862745 Graphite";
+        AppleAccentColor = -1;
+        AppleAquaColorVariant = 6;
+        AppleIconAppearanceTintColor = "Other";
+        AppleIconAppearanceCustomTintColor = "0.847059 0.847059 0.862745 1.000000"; # Graphite folder tint
         KeyRepeat = 2;
       };
 
@@ -73,10 +76,10 @@ lib.optionalAttrs (!linux) {
         FXPreferredViewStyle = "clmv"; # List view
         FXDefaultSearchScope = "SCcf"; # Search the current folder
         _FXSortFoldersFirst = true; # List with directorys at first
-        FinderSpawnTab = false; # Disable finder tabs (due to WM)
+        FinderSpawnTab = true; # Disable finder tabs (due to WM)
         FXRemoveOldTrashItems = true; # Delete bin in 30 days
         FXEnableExtensionChangeWarning = false; # Disable change fs-extension warning
-        showWindowTitlebarIcons = false;
+        showWindowTitlebarIcons = true;
         NSToolbarTitleViewRolloverDelay = 0.2;
         AppleShowAllFiles = true;
         ShowPathbar = true;
