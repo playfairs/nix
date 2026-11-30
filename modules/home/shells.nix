@@ -155,6 +155,6 @@ in
   };
 
   home.file.".hushlogin".text = "";
-  my.starship.format = "barebones"; # "default" | "minimal" | "barebones" | "format1" | "format2" | "filled"
-  my.starship.theme = "catppuccin"; # "tokyo_night" | "catppuccin" | "gruvbox" — ignored when format = "filled"
+  my.starship.format = "format2"; # "default" | "minimal" | "barebones" | "format1" | "format2" | "filled"
+  my.starship.theme = "tokyo_night"; # "tokyo_night" | "catppuccin" | "gruvbox" — ignored when format = "filled"
 }
