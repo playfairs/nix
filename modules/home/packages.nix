@@ -115,6 +115,7 @@ in
         iina
         duti
         aria2
+        telegram-desktop
         # firefox-esr
         bun
         urban-cli
