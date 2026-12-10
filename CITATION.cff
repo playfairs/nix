@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this configuration, please cite it as follows."
+type: software
+title: "Nix Configuration"
+authors:
+  - name: "playfairs"
+license: Unlicense
+repository-code: "https://gitlab.com/repolish/nix"
+url: "https://github.com/playfairs/nix"
