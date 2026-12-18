@@ -14,7 +14,7 @@
     settings = {
       theme = "Rose Pine";
       macos-titlebar-style = "hidden";
-      background-opacity = 0.60;
+      background-opacity = 0.90;
       background-blur = "macos-glass-clear";
       quit-after-last-window-closed = true;
       window-save-state = "never";

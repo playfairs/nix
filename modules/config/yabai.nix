@@ -41,7 +41,7 @@ lib.optionalAttrs (!linux) {
     enable = true;
 
     skhdConfig = ''
-      cmd - return : open -a ${pkgs.kitty}/Applications/kitty.app
+      cmd - return : open -a ${pkgs.ghostty-bin}/Applications/Ghostty.app
       alt - return : yabai -m window --toggle native-fullscreen
     '';
   };
