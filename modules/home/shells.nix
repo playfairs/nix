@@ -36,6 +36,7 @@ let
     "gut" = "git";
     "hls" = "haskell-language-server-9.10.3";
     "vis" = "~/.nix-profile/bin/vis";
+    "bathroom" = "wc";
   };
 
   darwinAliases = lib.optionalAttrs darwin {

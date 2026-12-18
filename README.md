@@ -128,3 +128,264 @@ Here are two excellent videos to get started:
 * [https://youtu.be/CwfKlX3rA6E](https://youtu.be/CwfKlX3rA6E)
 
 Both explain NixOS and Flakes in a clear and approachable way.
+
+## macOS Nix Coverage
+
+This new section aims to declaratively explain how much of macOS can be managed through Nix, nix-darwin, and Home Manager.
+
+<details>
+<summary><strong>System & Package Management</strong></summary>
+
+| Component | Coverage |
+|---|---|
+| Package management | Full |
+| CLI utilities | Full |
+| GUI applications | Extensive |
+| macOS application bundles | Extensive |
+| System packages | Full |
+| Package overlays | Full |
+| Package overrides | Full |
+| Custom derivations | Full |
+| Build systems | Full |
+| Compilers and toolchains | Full |
+| Development environments | Full |
+| Flakes and devShells | Full |
+| System configuration | Extensive |
+| macOS defaults | Extensive |
+| System updates | Partial |
+| Software updates | Partial |
+
+</details>
+
+<details>
+<summary><strong>Shell & Development Environment</strong></summary>
+
+| Component | Coverage |
+|---|---|
+| Shell installations | Full |
+| Shell configuration | Full |
+| Environment variables | Full |
+| Aliases and functions | Full |
+| Prompt configuration | Full |
+| Dotfiles | Full |
+| Terminal emulators | Full |
+| Terminal configuration | Full |
+| Text editors | Full |
+| IDEs | Extensive |
+| Language servers | Full |
+| Programming languages | Full |
+| Compilers | Full |
+| Debuggers | Full |
+| Linters and formatters | Full |
+| Git configuration | Full |
+| Git hooks | Full |
+| SSH configuration | Full |
+| GPG configuration | Full |
+| Documentation tooling | Full |
+| CI/CD environments | Full |
+
+</details>
+
+<details>
+<summary><strong>Applications & Desktop Environment</strong></summary>
+
+| Component | Coverage |
+|---|---|
+| GUI applications | Extensive |
+| Application launchers | Extensive |
+| Menu bar utilities | Extensive |
+| Browser installations | Extensive |
+| Browser extensions | Extensive |
+| Browser policies | Extensive |
+| Default applications | Extensive |
+| File associations | Partial |
+| Icons | Extensive |
+| Fonts | Full |
+| Themes | Full |
+| Wallpapers | Extensive |
+| Dock configuration | Extensive |
+| Finder preferences | Extensive |
+| Menu bar configuration | Extensive |
+| Mission Control preferences | Extensive |
+| Spaces configuration | Limited |
+| Window managers | Extensive |
+| Window management rules | Full |
+| Keyboard shortcuts | Full |
+| Hotkeys | Full |
+| Login items | Extensive |
+
+</details>
+
+<details>
+<summary><strong>Hardware & Peripherals</strong></summary>
+
+| Component | Coverage |
+|---|---|
+| Hardware information | Full |
+| Hardware telemetry | Extensive |
+| Display preferences | Extensive |
+| Resolution settings | Partial |
+| Multi-monitor arrangements | Partial |
+| Color profiles | Partial |
+| Input device configuration | Extensive |
+| Keyboard configuration | Extensive |
+| Mouse preferences | Extensive |
+| Trackpad preferences | Extensive |
+| Audio configuration | Extensive |
+| Audio routing | Partial |
+| Battery management | Partial |
+| Power management | Partial |
+| Sleep settings | Extensive |
+| Wake behavior | Limited |
+| Fan control | Limited |
+| Thermal management | Not manageable |
+| True Tone | Not manageable |
+| Night Shift | Limited |
+| Apple Diagnostics | Not manageable |
+
+</details>
+
+<details>
+<summary><strong>Networking & Security</strong></summary>
+
+| Component | Coverage |
+|---|---|
+| Network configuration | Extensive |
+| DNS configuration | Full |
+| Proxy configuration | Full |
+| Firewall configuration | Extensive |
+| VPN clients | Extensive |
+| VPN configuration | Extensive |
+| SSH keys | Extensive |
+| Certificates | Extensive |
+| Credential management | Partial |
+| Keychain | Limited |
+| GPG | Full |
+| Secrets management | Full |
+| Password managers | Extensive |
+| Security preferences | Extensive |
+| Privacy preferences | Partial |
+| Gatekeeper | Partial |
+| FileVault | Partial |
+| System Integrity Protection | Not manageable |
+| System extensions | Limited |
+| Kernel extensions | Limited |
+| Code signing | Extensive |
+
+</details>
+
+<details>
+<summary><strong>Services & Automation</strong></summary>
+
+| Component | Coverage |
+|---|---|
+| LaunchAgents | Full |
+| LaunchDaemons | Extensive |
+| Background services | Extensive |
+| Scheduled tasks | Full |
+| Login automation | Extensive |
+| Shell scripts | Full |
+| System scripts | Extensive |
+| User-level services | Full |
+| Service dependencies | Extensive |
+| Service configuration | Extensive |
+| Automatic startup | Extensive |
+| Monitoring | Full |
+| Logging | Extensive |
+
+</details>
+
+<details>
+<summary><strong>Storage & Filesystems</strong></summary>
+
+| Component | Coverage |
+|---|---|
+| Filesystem permissions | Extensive |
+| External storage mounting | Extensive |
+| Automount configuration | Extensive |
+| Disk management | Partial |
+| APFS configuration | Limited |
+| Volume management | Partial |
+| File organization | Full |
+| Backup utilities | Full |
+| Time Machine configuration | Extensive |
+| Backup automation | Full |
+| Disk encryption | Partial |
+
+</details>
+
+<details>
+<summary><strong>Virtualization & Infrastructure</strong></summary>
+
+| Component | Coverage |
+|---|---|
+| Containers | Full |
+| Docker alternatives | Full |
+| Virtual machines | Extensive |
+| Kubernetes environments | Full |
+| Databases | Full |
+| Web servers | Full |
+| Reverse proxies | Full |
+| Local development servers | Full |
+| Cloud tooling | Full |
+| Infrastructure as Code | Full |
+| Monitoring stacks | Full |
+| CI/CD infrastructure | Full |
+
+</details>
+
+<details>
+<summary><strong>Media, AI & Gaming</strong></summary>
+
+| Component | Coverage |
+|---|---|
+| Media processing | Full |
+| Audio production tools | Extensive |
+| Video processing | Full |
+| Image processing | Full |
+| Local AI models | Full |
+| Machine learning environments | Full |
+| Scientific computing | Full |
+| GPU compute | Extensive |
+| Gaming utilities | Extensive |
+| Game launchers | Extensive |
+| Steam | Extensive |
+| Compatibility layers | Extensive |
+| Game-specific configurations | Extensive |
+
+</details>
+
+<details>
+<summary><strong>Apple Platform & Restricted Components</strong></summary>
+
+| Component | Coverage |
+|---|---|
+| XNU kernel | Not replaceable |
+| Kernel configuration | Not manageable |
+| Apple firmware | Not manageable |
+| Boot ROM | Not manageable |
+| Secure Enclave Processor | Not manageable |
+| RecoveryOS | Not manageable |
+| SEP firmware | Not manageable |
+| Apple Account | Not manageable |
+| iCloud infrastructure | Not manageable |
+| App Store authentication | Not manageable |
+| SIP | Not manageable |
+| Recovery environment | Not manageable |
+| NVRAM | Partial |
+| Boot configuration | Limited |
+| System volume | Not replaceable |
+
+</details>
+
+### Coverage Legend
+
+| Level | Meaning |
+|---|---|
+| Full | Declaratively manageable through Nix |
+| Extensive | Most functionality manageable, with some exceptions |
+| Partial | Only certain settings or functionality manageable |
+| Limited | Restricted, unsupported, or workaround-dependent |
+| Not manageable | Outside practical Nix control |
+
+**Note:** Coverage describes practical Nix management capabilities, not guarantees that every configuration is supported natively by nix-darwin or Home Manager. Some functionality requires custom activation scripts, launchd integration, or external macOS tooling.
