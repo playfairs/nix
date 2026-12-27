@@ -85,6 +85,11 @@ in
   programs.zsh = {
     enable = true;
     initContent = ''
+      if (( $+commands[bram] )); then
+        functions[_bram]="$(command bram completions zsh)"
+        compdef _bram bram
+      fi
+
       bindkey '^R' fzf-history-widget
       bindkey -s '^[[104;6u' 'hm\n'
 
