@@ -57,7 +57,7 @@
     };
 
     settings = {
-      theme = "catppuccin_mocha";
+      theme = "rose_pine";
 
       editor = {
         path-completion = true;

@@ -119,6 +119,7 @@ in
         # firefox-esr
         bun
         urban-cli
+        powershell
         ffmpeg
         shottr
         alacritty

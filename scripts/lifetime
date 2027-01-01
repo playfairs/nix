@@ -1,0 +1,30 @@
+#!/bin/bash
+
+python3 - <<'PY'
+import re
+import subprocess
+
+output = subprocess.check_output(
+    ["last", "-t", "console", "playfairs"],
+    text=True
+)
+
+total = 0
+sessions = 0
+
+for line in output.splitlines():
+    if not line.startswith("playfairs"):
+        continue
+
+    match = re.search(r'\((?:(\d+)\+)?(\d+):(\d+)\)', line)
+
+    if match:
+        days, hours, minutes = match.groups()
+        total += int(days or 0) * 1440
+        total += int(hours) * 60 + int(minutes)
+        sessions += 1
+
+print(f"Recorded sessions: {sessions}")
+print(f"Total uptime: {total // 1440}d {(total % 1440) // 60}h {total % 60}m")
+print(f"Total hours: {total / 60:.2f}h")
+PY
