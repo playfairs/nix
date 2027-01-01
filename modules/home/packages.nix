@@ -74,7 +74,6 @@ in
       uutils-diffutils
       uutils-findutils
       uutils-coreutils-noprefix
-      steam
     ])
 
     ++ lib.optionals (!(pkgs.stdenv.hostPlatform.isLinux && pkgs.stdenv.isAarch64)) [
@@ -96,7 +95,6 @@ in
         # }))
 
         rustup
-        mumble
         discord-rpc
         lolcat
         vis
@@ -115,7 +113,6 @@ in
         iina
         duti
         aria2
-        telegram-desktop
         # firefox-esr
         bun
         urban-cli
