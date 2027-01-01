@@ -802,11 +802,11 @@
         "treefmt-nix": "treefmt-nix_3"
       },
       "locked": {
-        "lastModified": 1798803000,
-        "narHash": "sha256-Eu+nTRTxQPQL10Ru7kn0M8ES/le4E5Ak1eL6xxMhNCw=",
+        "lastModified": 1798812600,
+        "narHash": "sha256-YcktLfgJVLcG1iKqYsuD5PZviP5UHWbTgg13E5iVyrw=",
         "owner": "FlameFlag",
         "repo": "nixcord",
-        "rev": "0f94bfd45ef3106413278a1265c42159e806f367",
+        "rev": "22c656634fe67a63c2e8febcb25435e7e6886e11",
         "type": "github"
       },
       "original": {
@@ -1169,11 +1169,11 @@
       },
       "locked": {
         "dir": "scripts/nix",
-        "lastModified": 1798774379,
-        "narHash": "sha256-mdmiAV8mvU/JdxMIkpAa/L5VvlMwdlyY56pmYS0Lfw8=",
+        "lastModified": 1798805187,
+        "narHash": "sha256-0x2luKRVnhF20r8nCDKSwrTLto57Xy6v7HHSREdIT9g=",
         "owner": "nushell",
         "repo": "nushell",
-        "rev": "31f6e17c46182b4f006f9661dd834943a14cba20",
+        "rev": "3e925e9e9a7133ce6fef0be9923d389aedff7083",
         "type": "github"
       },
       "original": {
